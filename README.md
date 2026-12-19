@@ -3,12 +3,6 @@
 <h2>About Me</h2>
   <p>IT professional by day, content creator by night. Building things with technology that are useful, entertaining, or completely unnecessary.</p>
 
-<h2>Connect with me:</h2>
-
-[<img align="left" alt="JeremiahEaton | LinkedIn" width="22px" src="https://cdn.jsdelivr.net/npm/simple-icons@v3/icons/linkedin.svg" />][linkedin]
-
-[linkedin]: https://linkedin.com/in/jeremiahpeaton
-
 <!--
 **jpeaton/jpeaton** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
