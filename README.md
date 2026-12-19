@@ -1,7 +1,7 @@
 <h1>I'm Jeremiah.<br/><a href="https://github.com/jpeaton"></a><a href="https://www.linkedin.com/in/jeremiahpeaton/"></a>
 
 <h2>About Me</h2>
-  <p>IT professional by day, content creator by night. Building things with technology that are useful, entertaining, or completely unnecessary.</p>
+  <p>bro got a masters degree just to do ts 💔</p>
 
 <!--
 **jpeaton/jpeaton** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
